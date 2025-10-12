@@ -11,7 +11,7 @@ const postUrlController = async(req,res) => {
         })
     }
 
-    const postUrl = new URL({shortId:shortUrlId, reDirectUrl:url})
+    const postUrl = new URL({shortId:shortUrlId, redirectUrl:url})
     await postUrl.save()
 
     return res.status(201).json({

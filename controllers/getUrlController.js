@@ -12,4 +12,15 @@ const getShortUrl = async(req,res) => {
         })
     }
 }
-module.exports = getShortUrl
+
+const getUrl = async(req,res) => {
+  try {
+    const url = await URL.find({})
+     return res.status(200).json({
+        allUrl:url
+     })
+  } catch (error) {
+    
+  }
+}
+module.exports = {getShortUrl,getUrl}

@@ -1,8 +1,11 @@
 const express = require('express')
 require('dotenv').config()
 const connectDB = require('./config/db')
+const urlRouter = require('./routers/urlRouter')
 
 const app = express()
+app.use(express.json())
+app.use('/url',urlRouter)
 connectDB()
 app.get('/', (req,res) => {
     res.send("Hello")
