@@ -6,6 +6,7 @@ const app = express()
 connectDB()
 app.get('/', (req,res) => {
     res.send("Hello")
+    
 })
 
 const PORT  = process.env.PORT || 4000

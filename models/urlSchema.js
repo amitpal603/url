@@ -5,7 +5,7 @@ const urlSchema = new mongoose.Schema({
         type:String,
         required:true
     },
-    reDirectUrl:{
+    redirectUrl:{
         type:String
     }
 },{timestamps:true})
